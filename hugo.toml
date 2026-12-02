@@ -1,0 +1,41 @@
+title = "Neil C Ford"
+baseURL = 'https://blog.neilcford.uk'
+
+# This is what goes in <html lang="">
+locale = 'en-US'
+
+# This defines how dates are formatted
+defaultContentLanguage = "en-gb"
+
+theme = "rusty-typewriter"
+
+[rusty_typewriter]
+ [params.rtwt]
+  sidePane = false
+  countPageItems = 7 
+ [params.rtwt.home]
+  showBio = true
+  showAuthorImg = true
+  sidePaneTags = false
+  showFeatured = false
+  showRecent = true
+  hideRecentWhenFeatured = true
+  countRecent = 10
+ [params.rtwt.side.home]
+  sidePaneSticky = false 
+  taxonomies = ['tags']
+  countTaxonomy = 5
+ [params.rtwt.side.list]
+  sidePaneSticky = false
+ [params.rtwt.side.single]
+  sidePaneSticky = true 
+  showDetails = true
+  showTableOfContents = true
+  showAttachments = true
+  showRelated = true
+  countRelated = 5
+
+ [[menus.main]]
+  name = 'Posts'
+  pageRef = '/posts'
+  weight = 1
