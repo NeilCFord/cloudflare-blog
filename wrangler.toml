@@ -1,4 +1,4 @@
-name = "hosting-cloudflare-worker"
+name = 'cloudflare-blog'
 pages_build_output_dir = "./public"
 compatibility_date = "2026-12-02"
 
