@@ -20,7 +20,7 @@ theme = "rusty-typewriter"
   showFeatured = false
   showRecent = true
   hideRecentWhenFeatured = true
-  countRecent = 10
+  countRecent = 20
  [params.rtwt.side.home]
   sidePaneSticky = false 
   taxonomies = ['tags']
@@ -30,7 +30,7 @@ theme = "rusty-typewriter"
  [params.rtwt.side.single]
   sidePaneSticky = true 
   showDetails = true
-  showTableOfContents = true
+  showTableOfContents = false
   showAttachments = true
   showRelated = true
   countRelated = 5
@@ -39,3 +39,8 @@ theme = "rusty-typewriter"
   name = 'Posts'
   pageRef = '/posts'
   weight = 1
+
+ [[menus.main]]
+  name = 'About'
+  url = 'https://neilcford.uk'
+  weight = 2
